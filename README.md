@@ -2,7 +2,7 @@
 
 A single-page, dark-themed restaurant website built with HTML, [Tailwind CSS](https://tailwindcss.com/) (via CDN), and vanilla JavaScript.
 
-![Restoran hero section screenshot](img/screenshots/hero.png)
+![Restoran hero section screenshot](img/hero.png)
 
 ## Live Demo
 
